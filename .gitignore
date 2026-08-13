@@ -1,0 +1,56 @@
+# Backend build output
+/backend/omnillm-studio
+/backend/omnillm-studio.exe
+/backend/omnillm-studio.db
+/backend/attachments/
+
+# Desktop build output (Wails)
+/build/
+/backend/cmd/desktop/build/
+/backend/cmd/desktop/frontend_dist/*
+!/backend/cmd/desktop/frontend_dist/.gitkeep
+/build/
+
+# Frontend build output
+/frontend/dist/
+/frontend/node_modules/
+
+# Internal Docs
+/docs/internal_docs/*
+
+# IDE
+.vscode/
+.idea/
+.serena/
+# Keep .github/workflows tracked; exclude internal agent/copilot config
+.github/agents/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/backend/test-results/
+*.exe
+*.db
+playright.config.ts
+
+output/*
+*.exe
+build/*
+backend/chromem/*
+backend/omnillm-studio.db-wal
+backend/omnillm-studio.db-shm
+.playwright-mcp/*
+.playwright-cli/*
+
